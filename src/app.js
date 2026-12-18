@@ -27,7 +27,7 @@ export function renderPage({ service = 'academy-app', message, commit, environme
 <title>${escapeHtml(service)}</title>
 <style>
   body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 4rem auto; padding: 0 1rem; color: #1a1a2e; }
-  h1 { font-size: 2.25rem; color: #1d4ed8; }
+  h1 { font-size: 2.25rem; color: #1e3a8a; }
   dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1rem; }
   dt { font-weight: 600; }
   code { font-size: 1rem; }
